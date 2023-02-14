@@ -1,8 +1,8 @@
-# INTRODUCTION
+# Introduction
 
 A modern, secure, and user-friendly online banking platform designed to simply move your money anytime, anywhere. EBanking Suite allows you to manage your bank account, make online transactions, and stay on top of your finances. With features like account management, online banking, payment processing, loan services, customer support, notifications and alerts, "EBanking Suite" offers a comprehensive solution for all your banking needs.
 
-# ENTITY RELATIONSHIP DIAGRAM
+# Entity Relationship Diagram 
 
 ![BANKING APPLICATION ERD](https://user-images.githubusercontent.com/48221649/218883650-6ac83dff-7d86-4ed9-bcd0-8224a81e38e4.png)
 
