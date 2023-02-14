@@ -1,1 +1,3 @@
-Welcome to the group-project-e-banking-suite wiki!
+# INTRODUCTION
+
+A modern, secure, and user-friendly online banking platform designed to simply move your money anytime, anywhere. EBanking Suite allows you to manage your bank account, make online transactions, and stay on top of your finances. With features like account management, online banking, payment processing, loan services, customer support, notifications and alerts, "EBanking Suite" offers a comprehensive solution for all your banking needs.
