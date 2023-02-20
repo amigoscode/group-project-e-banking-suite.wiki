@@ -61,5 +61,5 @@ Java 17,
 Spring Boot CLI,
 An IDE such as Eclipse or IntelliJ IDEA,
 Spring Boot Version 3.0.1,
-OpenJDK Version 11.0.15,
+OpenJDK Version 17 or higher,
 PostgreSQL
